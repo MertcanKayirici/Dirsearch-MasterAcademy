@@ -1,316 +1,272 @@
-&#x20;\<p align="center">   \<img src="Assets/Banner/repository-banner.png" alt="Dirsearch Master Academy" width="100%"> \</p>
+# 🔎 Dirsearch Master Academy
 
-\<h1 align="center">🔎 Dirsearch Master Academy\</h1>
+> An open-source educational repository for mastering Dirsearch — from web content discovery fundamentals to advanced enumeration techniques and professional security assessment workflows.
 
-\<p align="center">
-&#x20; \<strong>Learn. Practice. Understand. Master.\</strong>
-\</p>
+<p align="center">
+  <img src="Assets/Logos/Dirsearch-Master-Academy.png" alt="Dirsearch Master Academy Logo" width="500">
+</p>
 
-\<p align="center">
-&#x20; A structured, hands-on learning platform for mastering Dirsearch — from web content discovery fundamentals to advanced scanning workflows, automation, and authorized security assessments.
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/License-MIT-green.svg](https://img.shields.io/badge/License-MIT-green.svg)" alt="MIT License">
-&#x20; \<img src="[https://img.shields.io/badge/Documentation-Markdown-blue.svg](https://img.shields.io/badge/Documentation-Markdown-blue.svg)" alt="Documentation">
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Web%20Security-red.svg](https://img.shields.io/badge/Focus-Web%20Security-red.svg)" alt="Web Security">
-&#x20; \<img src="[https://img.shields.io/badge/Learning-Hands--On-orange.svg](https://img.shields.io/badge/Learning-Hands--On-orange.svg)" alt="Hands-On Learning">
-&#x20; \<img src="[https://img.shields.io/badge/Curriculum-58%20Lessons-0078D4.svg](https://img.shields.io/badge/Curriculum-58%20Lessons-0078D4.svg)" alt="58 Lessons">
-\</p>
-
----
-
-## 📖 About the Project
-
-**Dirsearch Master Academy** is an open-source educational platform designed to provide a structured and practical learning experience for Dirsearch.
-
-The academy combines technical documentation, guided lessons, practical labs, quizzes, reference materials, visual explanations, and penetration testing workflows into a progressive curriculum.
-
-Rather than focusing only on command memorization, it emphasizes understanding how Dirsearch works internally, how HTTP requests are generated and processed, how wordlists and extensions are handled, and how discovered web resources should be analyzed and validated.
-
-The curriculum progresses from fundamental web concepts to advanced Dirsearch usage, automation, source-code exploration, and practical assessment workflows.
-
-Whether you are beginning your web content discovery journey or expanding your penetration testing knowledge, this academy provides a structured path for continuous learning.
-
-## ✨ Key Features
-
-\<table>
-&#x20; \<tr>
-&#x20;   \<td width="50%">
-&#x20;     \<h3>📘 Structured Learning\</h3>
-&#x20;     Five progressive learning parts covering Dirsearch fundamentals, architecture, core features, advanced usage, and internals.
-&#x20;   \</td>
-&#x20;   \<td width="50%">
-&#x20;     \<h3>⚡ Command Reference\</h3>
-&#x20;     A practical cheat sheet and dedicated reference materials for commands, options, wordlists, extensions, filtering, and configuration.
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td>
-&#x20;     \<h3>⚙️ Architecture Deep Dives\</h3>
-&#x20;     Understand target parsing, wordlist processing, request generation, response handling, result classification, and concurrency.
-&#x20;   \</td>
-&#x20;   \<td>
-&#x20;     \<h3>🧩 Advanced Techniques\</h3>
-&#x20;     Explore recursive discovery, authentication, proxy workflows, advanced filtering, multi-target scanning, and automation.
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td>
-&#x20;     \<h3>🧪 Hands-on Labs\</h3>
-&#x20;     39 guided exercises covering installation, scanning, wordlists, HTTP options, authentication, filtering, performance, and automation.
-&#x20;   \</td>
-&#x20;   \<td>
-&#x20;     \<h3>❓ Quizzes & Final Exam\</h3>
-&#x20;     Knowledge assessments, answer keys, explanations, a comprehensive final examination, and a completion certificate.
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td>
-&#x20;     \<h3>🛡️ Pentesting Workflows\</h3>
-&#x20;     Structured web reconnaissance, content enumeration, result validation, risk analysis, and reporting resources.
-&#x20;   \</td>
-&#x20;   \<td>
-&#x20;     \<h3>🤖 AI Learning Assistant\</h3>
-&#x20;     Interactive learning support for Dirsearch concepts, commands, practical labs, troubleshooting, and technical questions.
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+<p align="center">
+  <strong>Learn • Practice • Analyze • Assess • Master</strong>
+</p>
 
 ---
 
 ## 🤖 AI Learning Assistant
 
-\<p align="center">
-&#x20; \<img src="Assets/Screenshots/07-custom-gpt-home.png" alt="Dirsearch Master Academy AI Learning Assistant" width="650">
-\</p>
+Learn Dirsearch through an interactive AI-powered instructor built around the academy's curriculum and documentation.
 
-\<p align="center">
-&#x20; \<strong>Your interactive companion throughout the Dirsearch learning journey.\</strong>
-\</p>
+### 🚀 Try Dirsearch Master Academy
 
-\<p align="center">
-&#x20; \<a href="[https://chatgpt.com/plugins/plugins_6b11ef6b8e3081918180b6699bae8d13?utm_source=chatgpt.com](https://chatgpt.com/plugins/plugins_6b11ef6b8e3081918180b6699bae8d13?utm_source=chatgpt.com)">
-&#x20;   \<img src="[https://img.shields.io/badge/Launch-AI%20Learning%20Assistant-74aa9c?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Launch-AI%20Learning%20Assistant-74aa9c?style=for-the-badge\&logo=openai\&logoColor=white)" alt="Launch Dirsearch Master Academy">
-&#x20; \</a>
-\</p>
+**[Open Dirsearch Master Academy](https://chatgpt.com/plugins/plugins_6b11ef6b8e3081918180b6699bae8d13)**
 
-The AI Learning Assistant complements the academy's documentation and practical exercises.
+The AI assistant can help you:
 
-It can help learners:
+- Learn Dirsearch from beginner to advanced level.
+- Understand commands and options step by step.
+- Follow the academy's structured lessons.
+- Work through practical labs with guided explanations.
+- Analyze command output and HTTP responses.
+- Understand wordlists, extensions, recursion, and filtering.
+- Test your knowledge with interactive questions.
+- Apply Dirsearch in authorized security assessments.
 
-- Understand Dirsearch concepts and architecture.
-- Explore commands, options, and scanning workflows.
-- Understand wordlist processing and extension handling.
-- Work through academy labs step by step.
-- Interpret scan results and HTTP responses.
-- Troubleshoot configuration and scanning issues.
-- Reinforce knowledge through interactive explanations.
-
-\<p align="center">
-&#x20; \<img src="Assets/Screenshots/08-custom-gpt-demo.png" alt="Dirsearch Master Academy AI Assistant Demo" width="750">
-\</p>
+The assistant follows the academy's learning materials and provides instruction in English.
 
 ---
 
-## 📸 Academy Preview
+## 📖 About
 
-Explore some of the learning materials and practical resources included in the academy.
+**Dirsearch Master Academy** is an open-source educational project designed to provide a structured and practical learning path for mastering [Dirsearch](https://github.com/maurosoria/dirsearch).
 
-\<table>
-&#x20; \<tr>
-&#x20;   \<td align="center" width="50%">
-&#x20;     \<strong>Cheat Sheet\</strong>\<br>\<br>
-&#x20;     \<img src="Assets/Screenshots/01-cheatsheet-preview\.png" width="100%" alt="Dirsearch Cheat Sheet">
-&#x20;   \</td>
-&#x20;   \<td align="center" width="50%">
-&#x20;     \<strong>Course Materials\</strong>\<br>\<br>
-&#x20;     \<img src="Assets/Screenshots/02-course-preview\.png" width="100%" alt="Dirsearch Course Preview">
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="center" width="50%">
-&#x20;     \<strong>Technical Lessons\</strong>\<br>\<br>
-&#x20;     \<img src="Assets/Screenshots/03-dirsearch-preview\.png" width="100%" alt="Dirsearch Technical Lessons">
-&#x20;   \</td>
-&#x20;   \<td align="center" width="50%">
-&#x20;     \<strong>Hands-on Labs\</strong>\<br>\<br>
-&#x20;     \<img src="Assets/Screenshots/04-lab-preview\.png" width="100%" alt="Dirsearch Lab Preview">
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="center" width="50%">
-&#x20;     \<strong>Knowledge Quiz\</strong>\<br>\<br>
-&#x20;     \<img src="Assets/Screenshots/05-quiz-preview\.png" width="100%" alt="Quiz Preview">
-&#x20;   \</td>
-&#x20;   \<td align="center" width="50%">
-&#x20;     \<strong>Answer Key & Explanations\</strong>\<br>\<br>
-&#x20;     \<img src="Assets/Screenshots/06-answer-key-preview\.png" width="100%" alt="Answer Key Preview">
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+Dirsearch is a web path discovery tool used to identify hidden directories and files on web servers through wordlist-based enumeration.
 
----
+This academy goes beyond basic command usage. It explores how Dirsearch works, how its features interact, how to interpret HTTP responses, and how to apply the tool effectively during authorized web security assessments.
 
-## 🗺️ Learning Path
+The curriculum covers:
 
-The academy follows a progressive learning journey, taking learners from foundational knowledge to advanced technical understanding and practical assessment workflows.
+- Web content discovery fundamentals
+- Dirsearch architecture and request lifecycle
+- Command structure and core options
+- Wordlist selection and extension processing
+- Recursive discovery and response filtering
+- Authentication and proxy configuration
+- Performance optimization and automation
+- Internal architecture and extensibility
+- Practical labs and knowledge assessments
+- Professional web reconnaissance and penetration testing workflows
+
+The learning approach follows a structured progression:
 
 ```text
-                     CHEAT SHEET
-                         │
-                         ▼
-                    COURSE BASICS
-                         │
-                         ▼
-                  INTRODUCTION TO
-                     DIRSEARCH
-                         │
-                         ▼
-               ARCHITECTURE & REQUEST
-                     LIFECYCLE
-                         │
-                         ▼
-                    CORE FEATURES
-                         │
-                         ▼
-               ADVANCED USAGE &
-                    AUTOMATION
-                         │
-                         ▼
-              INTERNALS & EXTENSIBILITY
-                         │
-                         ▼
-                  REFERENCE MATERIALS
-                         │
-                         ▼
-                    HANDS-ON LABS
-                         │
-                         ▼
-                      QUIZZES
-                         │
-                         ▼
-               PENTESTING WORKFLOWS
-                         │
-                         ▼
-                    FINAL EXAM
-                         │
-                         ▼
-               AI-ASSISTED LEARNING
+Understand
+    |
+    v
+Configure
+    |
+    v
+Execute
+    |
+    v
+Analyze
+    |
+    v
+Validate
+    |
+    v
+Assess
+    |
+    v
+Report
 ```
 
-## 📚 Curriculum Overview
+---
 
-The academy is organized into multiple learning areas, each designed to build on the knowledge acquired in previous sections.
+## ✨ Features
 
-| Learning Area           | Topics                                                                                            |
-| ----------------------- | ------------------------------------------------------------------------------------------------- |
-| Course Fundamentals     | Web architecture, HTTP/HTTPS, URLs, installation, command structure                               |
-| Introduction            | Dirsearch purpose, history, evolution, and fundamental concepts                                   |
-| Architecture            | Request lifecycle, target parsing, wordlist processing, request dispatch, response processing     |
-| Core Features           | Target input, wordlists, extensions, HTTP methods, authentication, proxies, recursion             |
-| Filtering & Performance | Status codes, response filters, wildcard responses, threads, retries, rate control                |
-| Advanced Usage          | Raw HTTP requests, authenticated discovery, virtual hosts, proxy chaining, multi-target workflows |
-| Automation              | Bash automation, Python automation, JSON output, result processing                                |
-| Internals               | Source-code layout, configuration defaults, concurrency, Python API, extensibility, debugging     |
-| Practical Assessment    | Web reconnaissance, content discovery, result validation, risk analysis, reporting                |
+### 📘 Structured Learning Curriculum
 
-## 🧪 Learning & Assessment
+A comprehensive curriculum organized into five major learning parts, progressing from introductory concepts to advanced internals.
 
-The academy combines multiple learning methods to reinforce technical understanding and practical skills.
+### ⚙️ Dirsearch Architecture
 
-- **Course:** Build foundational knowledge through structured lessons.
-- **Technical Lessons:** Explore Dirsearch features, architecture, and implementation details.
-- **Reference Materials:** Quickly review commands, options, HTTP status codes, and file extensions.
-- **Labs:** Apply knowledge through 39 guided practical exercises.
-- **Quizzes:** Evaluate understanding through section-based assessments.
-- **Answer Keys:** Review correct answers and explanations.
-- **Final Exam:** Assess knowledge across the academy curriculum.
-- **Certificate:** A completion certificate included with the final examination materials.
-- **Pentest Resources:** Organize authorized assessments using practical workflows, checklists, and reporting templates.
-- **Visual Diagrams:** Understand important concepts through architecture, request lifecycle, wordlist processing, recursive discovery, and pentesting visuals.
+Understand the internal workflow behind Dirsearch, including:
+
+- Application architecture
+- Request lifecycle
+- HTTP communication
+- Wordlist processing
+- Extension handling
+- Response analysis
+
+### 🔍 Core Feature Exploration
+
+Explore the essential and advanced capabilities of Dirsearch:
+
+- Target configuration
+- Wordlist management
+- Extension specification
+- Recursive discovery
+- Subdirectory configuration
+- Response filtering
+- Authentication
+- Proxy support
+- Thread and timeout configuration
+- Output and reporting
+
+### 🧪 Hands-on Labs
+
+Practice concepts through structured exercises designed to reinforce practical understanding.
+
+### ❓ Knowledge Assessments
+
+Test your understanding through progressive quizzes, answer explanations, and a final examination.
+
+### 📚 Reference Library
+
+Access organized reference documentation for commands, options, workflows, and important Dirsearch concepts.
+
+### 🛡️ Pentest Methodology
+
+Learn how Dirsearch fits into a broader web reconnaissance and authorized security assessment process.
+
+### 🖼️ Visual Learning
+
+Explore screenshots and visual learning materials that support the academy's documentation and learning experience.
 
 ---
 
-## 📊 Academy at a Glance
+## 📚 Curriculum
 
-\<table>
-&#x20; \<tr>
-&#x20;   \<td align="center" width="25%">
-&#x20;     \<h2>58\</h2>
-&#x20;     \<strong>Technical Lessons\</strong>
-&#x20;   \</td>
-&#x20;   \<td align="center" width="25%">
-&#x20;     \<h2>39\</h2>
-&#x20;     \<strong>Practical Labs\</strong>
-&#x20;   \</td>
-&#x20;   \<td align="center" width="25%">
-&#x20;     \<h2>15\</h2>
-&#x20;     \<strong>Reference Guides\</strong>
-&#x20;   \</td>
-&#x20;   \<td align="center" width="25%">
-&#x20;     \<h2>5\</h2>
-&#x20;     \<strong>Learning Parts\</strong>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+The academy is divided into five main learning parts.
 
-Additional materials include six section quizzes, a comprehensive final exam, pentesting workflows, practical resources, and visual diagrams.
+| Part | Topic | Focus |
+|---|---|---|
+| Part 01 | Introduction | Fundamentals and getting started |
+| Part 02 | Architecture and Request Lifecycle | Internal workflow and HTTP request processing |
+| Part 03 | Core Features | Essential Dirsearch functionality |
+| Part 04 | Advanced Usage and Automation | Advanced configuration and automation |
+| Part 05 | Internals and Extensibility | Internal components and extensibility |
+
+Each part contains structured lessons designed to build knowledge progressively.
 
 ---
 
-## 🖼️ Visual Learning Materials
+## 🧪 Practical Labs
 
-The academy includes visual explanations designed to make important Dirsearch concepts easier to understand.
+The academy includes **39 hands-on labs** covering concepts and practical Dirsearch workflows.
 
-\<table>
-&#x20; \<tr>
-&#x20;   \<td align="center" width="50%">
-&#x20;     \<strong>01 — Dirsearch Architecture\</strong>\<br>\<br>
-&#x20;     \<img src="Assets/Diagrams/01_Dirsearch_Architecture.png" width="100%" alt="Dirsearch Architecture">
-&#x20;   \</td>
-&#x20;   \<td align="center" width="50%">
-&#x20;     \<strong>02 — Request Lifecycle & Routing\</strong>\<br>\<br>
-&#x20;     \<img src="Assets/Diagrams/02_Request_Lifecycle_and_Routing.png" width="100%" alt="Request Lifecycle and Routing">
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="center" width="50%">
-&#x20;     \<strong>03 — Wordlist & Extension Processing\</strong>\<br>\<br>
-&#x20;     \<img src="Assets/Diagrams/03_Wordlist_and_Extension_Processing.png" width="100%" alt="Wordlist and Extension Processing">
-&#x20;   \</td>
-&#x20;   \<td align="center" width="50%">
-&#x20;     \<strong>04 — Recursive Discovery & Response Filtering\</strong>\<br>\<br>
-&#x20;     \<img src="Assets/Diagrams/04_Recursive_Discovery_and_Response_Filtering.png" width="100%" alt="Recursive Discovery and Response Filtering">
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="center" colspan="2">
-&#x20;     \<strong>05 — Pentest Methodology & Learning Roadmap\</strong>\<br>\<br>
-&#x20;     \<img src="Assets/Diagrams/05_Pentest_Methodology_and_Learning_Roadmap.png" width="100%" alt="Pentest Methodology and Learning Roadmap">
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+Labs are organized to reinforce the corresponding curriculum topics.
+
+They focus on:
+
+- Understanding command behavior
+- Configuring targets and wordlists
+- Processing extensions
+- Working with recursive discovery
+- Filtering HTTP responses
+- Handling authentication and proxies
+- Optimizing scans
+- Interpreting results
+- Applying discovery techniques in practical scenarios
+
+The goal is not simply to memorize commands, but to understand why and when to use them.
+
+---
+
+## ❓ Quizzes and Final Examination
+
+Knowledge assessments help reinforce the concepts covered throughout the curriculum.
+
+The assessment section includes:
+
+- Topic-based quizzes
+- Progressive knowledge checks
+- Answer explanations
+- Final examination
+- Answer keys
+- Certificate documentation
+
+The assessments are designed to evaluate both conceptual understanding and practical decision-making.
+
+---
+
+## 📖 Reference Library
+
+The reference section provides quick access to important Dirsearch documentation.
+
+It is intended to serve as a companion during lessons, labs, and authorized assessments.
+
+Use it to review:
+
+- Command syntax
+- Available options
+- Wordlist behavior
+- Extension processing
+- HTTP response handling
+- Recursive discovery
+- Filtering techniques
+- Authentication and proxy configuration
+- Reporting and automation workflows
+
+---
+
+## 🛡️ Pentest Methodology
+
+Dirsearch is most useful when integrated into a structured web reconnaissance and security assessment workflow.
+
+The academy includes a dedicated pentest section covering:
+
+| Section | Description |
+|---|---|
+| Web Reconnaissance | Understanding the target and discovery scope |
+| Content and Directory Enumeration | Identifying accessible web paths |
+| Dirsearch Assessment Workflow | Applying Dirsearch systematically |
+| Result Validation | Verifying discovered resources and responses |
+| Risk Analysis and Reporting | Evaluating findings and documenting results |
+
+Additional resources include:
+
+- Engagement Workflow
+- Web Content Discovery Checklist
+- Wordlist Selection Guide
+- False Positive Validation Guide
+- Reporting Template
+
+**Important:** All practical testing must be performed against systems you own or have explicit authorization to assess.
+
+---
+
+## 🖼️ Screenshots
+
+The following screenshots demonstrate the academy interface, learning experience, reference documentation, and assessment materials.
+
+### 01 — Academy Plugin Overview
+
+![Academy Plugin Overview](Assets/Screenshots/01_Academy_Plugin_Overview.png)
+
+### 02 — Academy Learning Experience
+
+![Academy Learning Experience](Assets/Screenshots/02_Academy_Learning_Experience.png)
+
+### 03 — Dirsearch Cheat Sheet
+
+![Dirsearch Cheat Sheet](Assets/Screenshots/03_Dirsearch_Cheat_Sheet.png)
+
+### 04 — Quiz Question Interface
+
+![Quiz Question Interface](Assets/Screenshots/04_Quiz_Question_Interface.png)
+
+### 05 — Quiz Answer Explanation
+
+![Quiz Answer Explanation](Assets/Screenshots/05_Quiz_Answer_Explanation.png)
 
 ---
 
 ## 📂 Repository Structure
 
 ```text
-Dirsearch-Master-Academy/
-│
-├── .github/
-│   ├── ISSUE_TEMPLATE/
-│   ├── workflows/
-│   └── pull_request_template.md
-│
-├── 01_Cheat_Sheet/
-│   ├── Dirsearch_Cheat_Sheet.md
-│   └── README.md
-│
-├── 02_Course/
-│   ├── 24 structured course lessons
-│   └── README.md
+Dirsearch-MasterAcademy/
 │
 ├── 03_Dirsearch/
 │   ├── Part_01_Introduction/
@@ -318,154 +274,173 @@ Dirsearch-Master-Academy/
 │   ├── Part_03_Core_Features/
 │   ├── Part_04_Advanced_Usage_and_Automation/
 │   ├── Part_05_Internals_and_Extensibility/
-│   └── README.md
-│
-├── 04_Reference/
-│   ├── 15 technical reference documents
-│   └── README.md
-│
-├── 05_Labs/
-│   ├── Part_01_Basics/
-│   ├── Part_02_Wordlists_and_Extensions/
-│   ├── Part_03_HTTP_and_Authentication/
-│   ├── Part_04_Recursive_Discovery_and_Filters/
-│   ├── Part_05_Performance_and_Proxy/
-│   ├── Part_06_Output_and_Real_World/
-│   ├── Part_07_CTF_and_Training_Applications/
-│   ├── Part_08_Automation/
-│   └── README.md
-│
-├── 06_Quizzes/
-│   ├── Part_01_Fundamentals/
-│   ├── Part_02_Wordlists_and_Extensions/
-│   ├── Part_03_HTTP_and_Authentication/
-│   ├── Part_04_Recursion_and_Filtering/
-│   ├── Part_05_Performance_and_Proxy/
-│   ├── Part_06_Real_World_and_Automation/
-│   ├── Part_07_Final_Exam/
-│   └── README.md
-│
-├── 07_Pentest/
-│   ├── Resources/
-│   ├── 01_Web_Reconnaissance.md
-│   ├── 02_Content_and_Directory_Enumeration.md
-│   ├── 03_Dirsearch_Assessment_Workflow.md
-│   ├── 04_Result_Validation.md
-│   ├── 05_Risk_Analysis_and_Reporting.md
-│   └── README.md
+│   │
+│   ├── 04_Reference/
+│   ├── 05_Labs/
+│   ├── 06_Quizzes/
+│   │
+│   └── 07_Pentest/
+│       ├── Resources/
+│       ├── 01_Web_Reconnaissance.md
+│       ├── 02_Content_and_Directory_Enumeration.md
+│       ├── 03_Dirsearch_Assessment_Workflow.md
+│       ├── 04_Result_Validation.md
+│       ├── 05_Risk_Analysis_and_Reporting.md
+│       └── README.md
 │
 ├── Assets/
-│   ├── Banner/
-│   ├── Diagrams/
 │   ├── Logos/
 │   └── Screenshots/
 │
-├── .gitignore
-├── .markdownlint.json
+├── .github/
+│
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── LICENSE
-├── README.md
 ├── ROADMAP.md
-└── SECURITY.md
+├── SECURITY.md
+└── README.md
 ```
 
 ---
 
-## 🚀 Project Roadmap
+## 🎯 Learning Roadmap
 
-The roadmap outlines possible future improvements to Dirsearch Master Academy.
+The academy follows a progressive learning path:
 
-### v1.0.0 — Academy Foundation
-
-- [x] Structured learning curriculum
-- [x] 58 technical lessons
-- [x] Dirsearch cheat sheet
-- [x] 15 technical reference documents
-- [x] 39 practical lab exercises
-- [x] Section-based quizzes and answer keys
-- [x] Comprehensive final examination
-- [x] Completion certificate
-- [x] Pentesting workflows and practical resources
-- [x] Visual diagrams and learning materials
-- [x] AI Learning Assistant
-- [x] Repository documentation and contribution guidelines
-
-### Future Improvements
-
-- [ ] Expand advanced practical lab scenarios.
-- [ ] Add more complex web application assessment exercises.
-- [ ] Expand automation and scripting examples.
-- [ ] Add additional architecture and workflow diagrams.
-- [ ] Improve troubleshooting and result-validation scenarios.
-- [ ] Expand AI-assisted interactive learning capabilities.
-
-*Future improvements represent development goals and may evolve as the academy grows.*
+```text
+Dirsearch Fundamentals
+        |
+        v
+Architecture and Request Lifecycle
+        |
+        v
+Core Features
+        |
+        v
+Advanced Usage and Automation
+        |
+        v
+Internals and Extensibility
+        |
+        v
+Reference Documentation
+        |
+        v
+Hands-on Labs
+        |
+        v
+Knowledge Assessments
+        |
+        v
+Pentest Methodology
+        |
+        v
+Professional Application
+```
 
 ---
 
-## 🔐 Responsible Use
+## 📊 Academy Highlights
 
-Dirsearch is a web content discovery tool that can generate a significant number of HTTP requests. All materials in this academy are intended for legitimate educational purposes and authorized security assessments.
+| Category | Content |
+|---|---:|
+| Curriculum Parts | 5 |
+| Structured Lessons | 58 |
+| Hands-on Labs | 39 |
+| Reference Documents | 15 |
+| Pentest Main Guides | 5 |
+| Pentest Resource Guides | 5 |
+| AI Learning Assistant | Available |
+| Knowledge Assessments | Available |
+| Final Examination | Available |
+| Visual Learning Materials | Available |
 
-Use the provided techniques only against:
+---
 
-- Systems and applications you own.
-- Isolated training environments.
-- Authorized penetration testing targets.
-- Systems covered by explicit testing permission.
+## 🌍 Open Source
 
-Always verify authorization, scope, and applicable rate limits before scanning any target.
+Dirsearch Master Academy is an independent educational project created to make practical web content discovery knowledge more accessible.
 
-The learner is responsible for ensuring that all activities comply with applicable laws, regulations, and engagement rules.
+The repository is intended for:
+
+- Cybersecurity students
+- Aspiring penetration testers
+- Web application security researchers
+- Bug bounty learners
+- Security professionals
+- Anyone interested in understanding Dirsearch
+
+Contributions, suggestions, corrections, and improvements are welcome.
+
+---
 
 ## 🤝 Contributing
 
-Contributions are welcome!
+Contributions are welcome and appreciated.
 
-You can help improve the academy by:
+You can contribute by:
 
-- Enhancing technical documentation.
-- Creating new practical exercises.
-- Reviewing commands and examples.
-- Improving diagrams and visual explanations.
-- Expanding quizzes and assessment materials.
-- Reporting technical errors and suggesting improvements.
+- Improving existing documentation
+- Identifying technical inaccuracies
+- Suggesting additional learning materials
+- Improving lab instructions
+- Reporting documentation issues
+- Proposing new educational content
 
 Before contributing, please review:
 
-- [Contributing Guidelines](CONTRIBUTING.md)
-- [Code of Conduct](CODE_OF_CONDUCT.md)
-- [Security Policy](SECURITY.md)
+- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- [SECURITY.md](SECURITY.md)
 
-## 🌍 Open Source & Community
+---
 
-Dirsearch Master Academy is an open-source educational project built to make practical web content discovery and security learning more accessible.
+## 🚀 Project Status
 
-If you find the project useful, consider giving the repository a ⭐ and contributing to its development.
+<details>
+<summary><strong>Version 1.0 — Completed Academy Content</strong></summary>
+
+- [x] Structured curriculum
+- [x] Introduction and fundamentals
+- [x] Architecture and request lifecycle
+- [x] Core features
+- [x] Advanced usage and automation
+- [x] Internals and extensibility
+- [x] Reference documentation
+- [x] Hands-on labs
+- [x] Quizzes and answer explanations
+- [x] Final examination
+- [x] Pentest methodology
+- [x] Pentest supporting resources
+- [x] AI Learning Assistant
+- [x] Visual learning screenshots
+
+</details>
+
+---
 
 ## 📄 License
 
-This project is licensed under the **MIT License**.
+This project is distributed under the license specified in the repository's [LICENSE](LICENSE) file.
 
-You are free to use, modify, and distribute the project in accordance with the license terms.
-
-See [LICENSE](LICENSE) for details.
+---
 
 ## 👨‍💻 Author
 
 **Mertcan Kayırıcı**
 
-Cybersecurity · Web Security · Open Source · Continuous Learning
+Computer Programmer • Cybersecurity Enthusiast • Open Source Contributor
 
-🐙 [GitHub Profile](https://github.com/MertcanKayirici)
+Creator of the Master Academy educational series.
+
+- GitHub: [@MertcanKayirici](https://github.com/MertcanKayirici)
+- Repository: [Dirsearch-MasterAcademy](https://github.com/MertcanKayirici/Dirsearch-MasterAcademy)
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Part of the Master Academy open-source cybersecurity education series.\</strong>
-&#x20; \<br>\<br>
-&#x20; Learn · Practice · Understand · Master
-&#x20; \<br>\<br>
-&#x20; Made with ❤️ for the cybersecurity community.
-\</p>
+<p align="center">
+  <strong>Learn • Practice • Analyze • Assess • Master</strong>
+  <br>
+  Made with ❤️ for the cybersecurity community.
+</p>
